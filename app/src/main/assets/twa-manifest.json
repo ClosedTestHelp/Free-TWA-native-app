@@ -1,0 +1,9 @@
+{
+    "name": "Render Duck",
+    "short_name": "RD Pro",
+    "description": "Free 3D Play Store screenshot generator.",
+    "start_url": "https://renderduck.com/",
+    "display": "fullscreen",
+    "orientation": "portrait",
+    "scope": "/"
+}
